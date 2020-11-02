@@ -1,1 +1,1 @@
-Welcome to the ISOFT2-2021-C02 wiki!
+En esta wiki se encontrará como ha ido evolucionando el proyecto, desde las primeras iteraciones en la que se realiza la planificación del mismo hasta la integración, explicando el proceso empleado , reuniones realizadas, toma de decisiones, explicaciones de los documentos generados, mejoras entre las iteraciones y en que derivan estas mejoras, y enlaces a los propios documentos.
