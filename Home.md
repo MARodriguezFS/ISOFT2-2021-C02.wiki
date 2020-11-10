@@ -1,3 +1,5 @@
 # **Proyecto de Gestión de Cadena de Restaurantes**
 
-En esta wiki se encontrará como ha ido evolucionando el proyecto, desde las primeras iteraciones en la que se realiza la planificación del mismo hasta la integración, explicando el proceso empleado , reuniones realizadas, toma de decisiones, explicaciones de los documentos generados, mejoras entre las iteraciones y en que derivan estas mejoras, y enlaces a los propios documentos.
+En esta wiki se encontrará como ha ido evolucionando el proyecto, desde Ellas primeras iteraciones en la que se realiza la planificación del mismo hasta la integración, explicando el proceso empleado , reuniones realizadas, toma de decisiones, explicaciones de los documentos generados, mejoras entre las iteraciones y en que derivan estas mejoras, y enlaces a los propios documentos.
+
+El dia 25/10/2020 se repartió los roles de coordinador y secretario.Se creó un repositorio de pruebas en GitHub para trabajar por parejas y familiarizarnos con el entorno.Por otro lado acordamos las veriones con las que ibamos a trabajar con las practicas y tambien creamos una carpeta compartida en google drive para guardar lo que trabajamos.[Actas de Proyecto](https://drive.google.com/drive/folders/1-v5lCARrKqHe2VZurW4uHJ6rPI7pkSXd?usp=sharing)
