@@ -6,6 +6,8 @@ El dia _25/10/2020_ se repartió los roles de coordinador y secretario.Se creó 
 
 El dia _02/11/2020_ se creó el repositorio definitivo con el que se ha trabajará.Tambien acordamos trabajar por parejas y realizamos un primer acercamiento a la planificación del proyecto.Por otro lado decidimos poner un salario de 20€/h para todos los trabajadores del equipo ya que será un equipo multidisciplinar.[Actas de Proyecto](https://drive.google.com/drive/folders/1-v5lCARrKqHe2VZurW4uHJ6rPI7pkSXd?usp=sharing)
 
-El dia _08/11/2020_ asignamos las diferentes tareas de la primera iteración por parejas para su posteior realización.Todas las parejas se comprometen a tenerlos para el martes día 10/11/2020 para poner en común con el grupo de trabajo y realizar el posterior diagrama de casos de uso general.
+El dia _08/11/2020_ asignamos las diferentes tareas de la primera iteración por parejas para su posteior realización.Todas las parejas se comprometen a tenerlos para el martes día 10/11/2020 para poner en común con el grupo de trabajo y realizar el posterior diagrama de casos de uso general.[Actas de Proyecto](https://drive.google.com/drive/folders/1-v5lCARrKqHe2VZurW4uHJ6rPI7pkSXd?usp=sharing)
+
+
 
 
