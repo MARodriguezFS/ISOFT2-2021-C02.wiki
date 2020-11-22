@@ -1,4 +1,4 @@
-![Titulo](https://i.postimg.cc/qv84zmdd/tituloV2.png)
+![Titulo](https://i.postimg.cc/xTQkfp7L/tituloV2.png)
 
 
 En esta wiki se encontrará como ha ido evolucionando el proyecto, desde las primeras iteraciones en la que se realiza la planificación del mismo hasta la integración, explicando el proceso empleado, reuniones realizadas, toma de decisiones, explicaciones de los documentos generados, mejoras entre las iteraciones y en qué derivan estas mejoras y enlaces a los propios documentos del proyecto.
