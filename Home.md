@@ -10,5 +10,9 @@ _El día 08/11/2020_ asignamos las diferentes tareas de la primera iteración po
 
 _El día 15/11/2020_ hemos borrado las actas que teníamos subidas en el "Code" de GitHub para organizar mejor la wiki con sus respectivos enlaces a la carpeta de drive en la que tenemos agrupadas todas las actas de las reuniones. Por otro lado, hemos creado diferentes ramas de desarrollo (3 ramas) para trabajar en parejas. Finalmente, hemos sacado todos los requisitos funcionales de la práctica organizándolo en módulos. También hemos terminado el PUD final y la [Agenda](https://drive.google.com/file/d/1Kw_QnWndKzMKjIfxJg96MLejIGhYmf0v/view?usp=sharing). A continuación se muestra el acta de la reunión: [Actas de proyecto](https://docs.google.com/document/d/1TOixUGbZx_-kdRztgzO-_ytINts9t3vYeRmvRQ2dnmM/edit?usp=sharing)
 
+_El día 21/11/2020_ tuvimos una reunión extraordinaria para corregir pequeños fallos en grupo que detectamos en la fase de diseño de la primera iteración del proyecto, concretamente en el diagrama de clases. También creados el modelo de datos (diagrama entidad relación) para comenzar a trabajar con la implementación y empezar a desarrollar nuestra base de datos. Por último, agrupamos todos los archivos ".vpp" de las diferentes ramas en un solo archivo. A continuación se muestra el acta de la reunión: [Actas de proyecto](https://docs.google.com/document/d/1DrPZp3Z7HCySKeHhqVw1qraxFJZhOEDkNpNJLyDo3iM/edit?usp=sharing) 
+
+_El día 22/11/2020_ nos reunimos como todas las semanas para ajustar la planificación del proyecto, ya que hemos observado algunas diferencias entre las estimaciones y las horas de trabajo. Decidimos comenzar con el solapamiento de tareas. Por último, también acordamos una nomenclatura para organizar de manera correcta las versiones de los archivos. A continuación se muestra el acta de la reunión: [Actas de proyecto](https://docs.google.com/document/d/1Xv9td04SVonBwkjIbTWFh0ZPN8En1VtkSMwGURy4ofo/edit?usp=sharing)
+
 
 
