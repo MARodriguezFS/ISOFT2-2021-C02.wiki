@@ -14,5 +14,7 @@ _El día 21/11/2020_ tuvimos una reunión extraordinaria para corregir pequeños
 
 _El día 22/11/2020_ nos reunimos como todas las semanas para ajustar la planificación del proyecto, ya que hemos observado algunas diferencias entre las estimaciones y las horas de trabajo. Decidimos comenzar con el solapamiento de tareas. Por último, también acordamos una nomenclatura para organizar de manera correcta las versiones de los archivos. A continuación se muestra el acta de la reunión: [Actas de proyecto](https://docs.google.com/document/d/1Xv9td04SVonBwkjIbTWFh0ZPN8En1VtkSMwGURy4ofo/edit?usp=sharing)
 
+_El día 29/11/2020_ nos reunimos para hablar sobre cambios realizados en la planificación del proyecto aumentando y disminuyendo horas en las fases según lo trabajado. También hemos tomado la decisión, para estar el menor tiempo parados, de ayudar a la pareja encargada de la implementación en caso de ser necesario. A continuación se muestra el acta de la reunión: [Actas de proyecto](https://docs.google.com/document/d/1gwj4VJP2Eg4kYIDPCSCVUWcPFtJC6lwv7fwEK8xzbac/edit?usp=sharing)
+
 
 
