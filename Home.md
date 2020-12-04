@@ -1,5 +1,7 @@
 ![Titulo](https://i.postimg.cc/cJhqY64Z/tituloV2.png)
 
+ <h2>🍕🍩 Sistema de gestión de cadenas de restaurantes🍔🌭</h2> 
+
 En esta wiki se encontrará como ha ido evolucionando el proyecto, desde las primeras iteraciones en la que se realiza la planificación del mismo hasta la integración, explicando el proceso empleado, reuniones realizadas, toma de decisiones, explicaciones de los documentos generados, mejoras entre las iteraciones y en qué derivan estas mejoras y enlaces a los propios documentos del proyecto.
 
 _El día 25/10/2020_ se repartió los roles de coordinador y secretario. Se creó un repositorio de pruebas en GitHub para trabajar por parejas y familiarizarnos con el entorno. Por otro lado, acordamos las versiones con las que íbamos a trabajar en las prácticas y también creamos una carpeta compartida en google drive para guardar lo que trabajamos. 
