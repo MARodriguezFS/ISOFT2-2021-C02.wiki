@@ -21,3 +21,5 @@ _El día 29/11/2020_ nos reunimos para hablar sobre cambios realizados en la pla
 
 
 _El día 07/12/2020_ nos reunimos para poner en común el trabajo realizado durante la semana. Por otro lado, hemos decidido que al detectar que en la fase de pruebas no conseguimos avanzar al ritmo de los tiempos acordados, hemos acordado que todas las parejas dediquen los 2 días siguientes a las pruebas. En caso de no poder avanzar pediremos tutoría. 📚[Actas de proyecto](https://docs.google.com/document/d/1u66vC8qTBevloujdcCZ8eUKo1Zakr4m6yPM8NiRT8n4/edit?usp=sharing)
+
+_El dia 13/12/2020_ nos reunimos para poner en común el trabajo realizado durante la semana.Tomamos la decisión de empezar las iteraciones 4 y 5,a falta de terminar las pruebas de las iteraciones anteriores. 📚[Actas de proyecto](https://docs.google.com/document/d/1MOoz3u5_SzOQwk8-I_QY2nsFR2W3t4bY7Bm3FZpcNcc/edit?usp=sharing)
