@@ -1,4 +1,4 @@
-# Experiencias
+# 💻Experiencias💪
 
 En esta página de la wiki se incluye la experiencia de cada uno de los miembros del grupo con respecto al proyecto, incluyendo una valoración del trabajo de prácticas.
 
