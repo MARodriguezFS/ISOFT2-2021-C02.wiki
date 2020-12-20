@@ -4,7 +4,7 @@ En esta página de la wiki se incluye la experiencia de cada uno de los miembros
 
 * **Miguel Ángel Rodríguez Fernández de Simón -> coordinador**
 
-
+***
 * **Mario Pérez Galán -> secretario**
 
 Con respecto a la práctica me ha parecido bastante útil, sin embargo en el inicio lo considero un poco lioso todo por que no está muy claro que es lo que hay que hacer, y que es lo que se nos pide. Pero una vez que comprendes en que consiste, te permite entender como se trabaja en una empresa y lo necesario que es la especificación de las distintas tareas que hay que realizar a la hora de desarrollar software .
@@ -12,24 +12,24 @@ Con respecto a la práctica me ha parecido bastante útil, sin embargo en el ini
 Por otro lado, en la realización del proyecto considero que en general todos hemos mostrado interés y hemos intentado trabajar para obtener el mejor resultado. Considero que la practica se podría mejorar en varios aspectos, pero teniendo en cuenta de que partíamos apenas sin base y con el tiempo disponible hemos hecho un buen trabajo.
 
 
-
+***
 * **Mario Ramos Esquinas**
 
 La práctica me ha parecido bastante interesante y útil aunque su desarrollo es bastante costoso. Requiere trabajo semanal y dedicarle varias horas. En septiembre, cuando vi el enunciado no sabía por donde empezar a trabajar y enfocar la práctica, pero a medida de asistir a clase y seguir el guión de las diapositivas de moodle supimos como plantear el inicio. Según fuimos avanzando y haciendo las iteraciones planteadas, surgieron numerosas dudas debido a que no teníamos ninguna base con las herramientas utilizadas (git, maven, junit, jaCoCo...). Esas dudas son resueltas entre todos los componentes del grupo, aunque trabajamos en parejas. En mi opinión, veo muy factible y acertado el trabajo en parejas dentro de un grupo "grande", ya que considero que es mucho más sencilla la organización de las tareas y podemos planificar mejor los tiempos de entrega de las tareas. En lo que se refiere a la práctica en general, considero muy importante la figura de un buen coordinador y secretario de grupo, debido a que facilita mucho el trabajo y ponen la "presión" necesaria para la entrega de las tareas a tiempo.
 
 Para finalizar, en lo que se refiere a nuestra entrega final de la práctica, pienso que nos hemos organizado muy bien y siempre intentando adecuarnos a los tiempos de entrega de las tareas. Soy consciente de que no es un trabajo perfecto. Todo nos ha pillado de nuevas y no tenemos experiencia trabajando en grupos tan grandes de trabajo, pero la entrega creo que es más que correcta. Han sido unas bonitas prácticas.
 
-
+***
 * **Fernando Rodríguez Gallego**
 
 
 
-
+***
 * **Alejandro Ruiz Aranda**
 
 
 
-
+***
 * **Jesús Ruiz Santiyán**
 
 
