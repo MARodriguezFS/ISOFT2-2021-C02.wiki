@@ -19,7 +19,8 @@ _El día 22/11/2020_ nos reunimos como todas las semanas para ajustar la planifi
 
 _El día 29/11/2020_ nos reunimos para hablar sobre cambios realizados en la planificación del proyecto aumentando y disminuyendo horas en las fases según lo trabajado. También hemos tomado la decisión, para estar el menor tiempo parados, de ayudar a la pareja encargada de la implementación en caso de ser necesario. A continuación se muestra el acta de la reunión: 📚[Actas de proyecto](https://docs.google.com/document/d/1gwj4VJP2Eg4kYIDPCSCVUWcPFtJC6lwv7fwEK8xzbac/edit?usp=sharing)
 
-
 _El día 07/12/2020_ nos reunimos para poner en común el trabajo realizado durante la semana. Por otro lado, hemos decidido que al detectar que en la fase de pruebas no conseguimos avanzar al ritmo de los tiempos acordados, hemos acordado que todas las parejas dediquen los 2 días siguientes a las pruebas. En caso de no poder avanzar pediremos tutoría. 📚[Actas de proyecto](https://docs.google.com/document/d/1u66vC8qTBevloujdcCZ8eUKo1Zakr4m6yPM8NiRT8n4/edit?usp=sharing)
 
 _El día 13/12/2020_ nos reunimos para poner en común el trabajo realizado durante la semana. Tomamos la decisión de empezar las iteraciones 4 y 5, a falta de terminar las pruebas de las iteraciones anteriores, las cuales se están realizando a la vez. 📚[Actas de proyecto](https://docs.google.com/document/d/1MOoz3u5_SzOQwk8-I_QY2nsFR2W3t4bY7Bm3FZpcNcc/edit?usp=sharing)
+
+_El día 20/12/2020_ nos reunimos para acordar las tareas pendientes antes de la entrega. Terminamos la iteración 3 e iteración 4 (a falta de las pruebas) y comenzamos a realizar la iteración 5. También finalizamos de retocar y añadir las páginas necesarias a la wiki del proyecto. 📚[Actas de proyecto](https://docs.google.com/document/d/1hyXU3oQvuySr1t6ywozDPjtvSixVDeh9G4yDUwcYwgQ/edit?usp=sharing)
