@@ -45,4 +45,9 @@ En definitiva, he estado bastante cómodo con este equipo de trabajo, se ha hech
 ***
 * **Jesús Ruiz Santiyán**
 
+La realización de la practica me ha parecido bastante importante para asentar los conocimientos que teníamos de las asignaturas anteriores y adquirir de buena manera lo que se quería enseñar en esta asignatura. Creo que ahora entiendo un poco mejor como son los proyectos donde se trabajan en grandes equipos y en esencial como se trabajaría en una empresa.
+
+Nada más empezar la práctica la afronté con buena fe pero con pensamientos de que iba a ser casi imposible. Se nos pedía que usáramos herramientas como github o maven, herramientas que nunca había visto y era como estar haciendo un trabajo en chino, avanzando pero sin saber muy bien como lo estaba haciendo. Sin embargo la práctica hace al maestro y conforme vas avanzando vas entendiendo todo y sabiendo manejar mejor las situaciones incluso de mejor forma y más eficiente. Quizá con lo que más he sufrido ha sido con las pruebas y de buena gana espero no tener que hacer muchas más pruebas ya que es un trabajo muy tedioso.
+
+En cuanto al grupo, creo que me han tocado unos buenos compañeros que han sido comprensivos si no he sabido hacer algo y me han ayudado en los momentos donde los necesitaba, en general bastante buenos y no me importaría seguir trabajando con ellos ya que también hemos hecho un buen trabajo y creo que con  tiempo podríamos sacar el proyecto completo de manera muy satisfactoria.
 
