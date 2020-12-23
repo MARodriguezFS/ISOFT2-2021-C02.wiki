@@ -30,6 +30,7 @@ Para finalizar, en lo que se refiere a nuestra entrega final de la práctica, pi
 
 ***
 * **Alejandro Ruiz Aranda**
+
 Mi experiencia con esta práctica ha terminado siendo bastante satisfactoria. Al principio tenía la sensación de que estábamos haciendo trabajo "a ciegas", sin entender para que servía y simplemente para cumplir plazos de entrega, pero al final todo ha ido cobrando sentido. 
 En general, he podido trabajar sin problema en todas las fases del desarrollo del software ya que tenía cierta experiencia de asignaturas de años anteriores, sin embargo, la parte de pruebas era totalmente nueva y me ha dado verdaderos quebraderos de cabeza, sobre todo el poder familiarizarme con la automatización de reports con Jacoco y Surefire.
 También destacar que con la realización de la práctica he conseguido dominar git, lo cual me parecer esencial a día 
