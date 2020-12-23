@@ -25,6 +25,7 @@ Para finalizar, en lo que se refiere a nuestra entrega final de la práctica, pi
 
 ***
 * **Fernando Rodríguez Gallego**
+
 Mi opinión sobre la práctica es que es una práctica donde aprendes muchísimo y todo muy importante, entre las herramientas y seguir desarrollando la implementación y la organización me parece una practica bastante completa, pero con mucha carga de trabajo sobre nosotros debido a que tantas herramientas nuevas, hay que aprender a usarlas y se junta todo con las demás asignaturas y a veces tienes que dejar la practica de lado porque tienes que estar con otras practicas, o preparando parciales porque la practica se iniciaba más o menos a partir de la semana 5 y lo que he dicho, se junta con parciales y otras entregas y se genera una presión porque ves que no llegas, pero bueno al final gracias al trabajo de todos hemos llegado, los profesores que hemos tenido en las prácticas han hecho todo lo posible por ayudarnos, cuando pedias ayuda te la daban entonces en general una practica bastante buena y muy util pero a lo mejor para mi gusto muy extensa o más bien con mucha carga de trabajo.
 
 
